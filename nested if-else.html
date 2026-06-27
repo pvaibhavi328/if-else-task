@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> nested if-else</h1>
+    <script>
+        // 1. positive-negative or zero
+        let num = 0;
+
+        console.log("1. Positive, Negative, or Zero");
+
+        if (num >= 0) {
+            if (num === 0) {
+                console.log("Zero");
+            } else {
+                console.log("Positive Number");
+            }
+        } else {
+            console.log("Negative Number");
+        }
+
+        console.log("------------------------------");
+
+        
+        // 2. Nested If-Else: Grade System
+        
+
+        let marks1 = 78;
+
+        console.log("2. Grade System");
+
+        if (marks1 >= 35) {
+            if (marks1 >= 75) {
+                console.log("Grade A");
+            } else {
+                console.log("Grade B");
+            }
+        } else {
+            console.log("Fail");
+        }
+
+        console.log("------------------------------");
+
+    
+        // 3. Nested If-Else: Maximum Between Three Numbers
+        
+
+        let a = 25;
+        let b = 40;
+        let c = 30;
+
+        console.log("3. Maximum Between Three Numbers");
+
+        if (a > b) {
+            if (a > c) {
+                console.log("Maximum Number is: " + a);
+            } else {
+                console.log("Maximum Number is: " + c);
+            }
+        } else {
+            if (b > c) {
+                console.log("Maximum Number is: " + b);
+            } else {
+                console.log("Maximum Number is: " + c);
+            }
+        }
+
+        console.log("------------------------------");
+
+        // 4. If-Else Ladder: Grade System
+    
+
+        let marks2 = 82;
+
+        console.log("4. Grade System (If-Else Ladder)");
+
+        if (marks2 >= 90) {
+            console.log("Grade A+");
+        } else if (marks2 >= 80) {
+            console.log("Grade A");
+        } else if (marks2 >= 70) {
+            console.log("Grade B");
+        } else if (marks2 >= 60) {
+            console.log("Grade C");
+        } else if (marks2 >= 35) {
+            console.log("Grade D");
+        } else {
+            console.log("Fail");
+        }
+    </script
+</body >
+</html >
